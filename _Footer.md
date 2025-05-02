@@ -1,6 +1,5 @@
 # Programación Orientada a Objetos - Gr(4) - UNAL
 
-## Retos
 | Reto | Tema                                       | Link                                   |
 |------|-------------------------------------------|----------------------------------------|
 |  1   | Clase 3: Resumen de Conceptos Clave en Python pt. 2 | [Reto 01](https://github.com/Jul1anT/Retos-OOP/wiki/Reto-01) |
