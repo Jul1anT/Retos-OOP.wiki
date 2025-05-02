@@ -1,0 +1,1 @@
+Se creo un UML de un sistema real a través de abstracción
