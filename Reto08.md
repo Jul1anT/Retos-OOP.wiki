@@ -1,4 +1,4 @@
-# Reto 8
+# OrderIterator
 Se implemento un iterador que facilita el recorrido de los ítems dentro de una orden.
 
 ## `OrderIterator`
